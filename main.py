@@ -1,4 +1,4 @@
-"""Write one original office joke."""
+"""Write one original office joke as UTF-8 without a trailing newline."""
 
 import os
 
